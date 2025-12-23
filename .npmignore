@@ -1,14 +1,11 @@
 # Source files
-src/
-*.ts
-!*.d.ts
 
 # Test files
 test/
 *.spec.ts
 *.test.ts
 coverage/
-
+updateversion.js
 # Build files
 *.tsbuildinfo
 

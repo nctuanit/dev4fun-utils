@@ -1,8 +1,8 @@
 {
   "name": "dev4fun-utils",
-  "version": "0.0.1",
+  "version": "0.0.4",
   "description": "Utility package for NestJS with TypeORM base entities and common decorators",
-  "author": "",
+  "author": "Nguyen Chau Tuan",
   "license": "MIT",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -19,30 +19,22 @@
   ],
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "https://github.com/nctuanit/dev4fun-utils"
   },
   "scripts": {
     "build": "nest build",
-    "prepublishOnly": "npm run build",
-    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
-    "start": "nest start",
-    "start:dev": "nest start --watch",
-    "start:debug": "nest start --debug --watch",
-    "start:prod": "node dist/main",
-    "lint": "eslint \"{src,apps,libs,test}/**/*.ts\" --fix",
-    "test": "jest",
-    "test:watch": "jest --watch",
-    "test:cov": "jest --coverage",
-    "test:debug": "node --inspect-brk -r tsconfig-paths/register -r ts-node/register node_modules/.bin/jest --runInBand",
-    "test:e2e": "jest --config ./test/jest-e2e.json"
+    "publish": "npm run build && npm version patch && bun publish --access public",
+    "version": "node updateversion.js"
   },
   "dependencies": {
     "@nestjs/common": "^11.0.1",
     "@nestjs/core": "^11.0.1",
     "@nestjs/platform-express": "^11.0.1",
     "@nestjs/swagger": "^11.2.3",
+    "argon2": "^0.44.0",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.3",
+    "hashids": "^2.3.0",
     "pg": "^8.16.3",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1",
